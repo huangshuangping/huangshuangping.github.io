@@ -5,6 +5,9 @@ title: 发表论文
 ---
 
 ## 发表论文
+- Yining Huang, Jinglin Liang, Chao Yin, Shuangping Huang, Diffusion Test-Time Scaling via Memory-Induced Sampling and Detail-Sensitive Reward, AAAI 2027, Accepted
+- Wenjie Peng, Quhui Ke, Yikai Li, Lei Sun, Shuangping Huang, SPAN: Salient Point-guided Supervision for Zero-Shot Video Moment Retrieval, AAAI 2027, Accepted
+- Zhiyuan Zhang, Tongtong Yang, Yu Jiang, Qisheng He, Jinglin Liang, Shuangping Huang, DriveCAST: Fewer Visual Tokens, Richer Spatio-temporal Reasoning for Vision-Language Models in Autonomous Driving, AAAI 2027, Accepted
 - Yiming Xia, Qiangya Guo, Yang Yang, Yutao Qin, Shuangping Huang, VFHG: Adaptive Preference Optimization for Online Chinese Handwriting via Visual Feedback, AAAI 2027, Accepted
 - Gege Zhang, Shuaicheng Niu, Gang Dai, Lei Sun, Shuangping Huang, Geometry-Aware Test-Time Learning for Quantitative Spatial Reasoning, ACM MM2026, Accepted
 - Wenjie Peng, Shuangping Huang, Yunqing Hu, Tianshui Chen, Dual-granularity Image-Text Alignment for Zero-Shot Composed Image Retrieval, Expert Systems With Applications 2026, Accepted
